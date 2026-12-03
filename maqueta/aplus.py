@@ -117,6 +117,15 @@ LIBROS[(8, "en")] = {**COMUN_EN,
                 ("l8-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
                 ("l8-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
 
+LIBROS[(9, "en")] = {**COMUN_EN,
+    "serie": "I Grow, I Discover · Book 9", "titulo": "Tommy Learns to Throw a Ball",
+    "bajada": "A read-aloud picture book about throwing a ball, the curve it draws in the air, and shapes all around us.",
+    "cuadros": [("l9-d04.jpg", (1150, 0, 2168, 1018)), ("l9-d08.jpg", (900, 0, 1918, 1018)), ("l9-exp.jpg", (0, 0, 2400, 1610))],
+    "adentro": [("l9-d02.jpg", "50% 60%", "A gentle story", "told by Tommy himself"),
+                ("l9-d05.jpg", "45% 50%", "Real, simple physics", "a thrown ball draws a curve"),
+                ("l9-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
+                ("l9-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
+
 # Recopilatorio 1 a 4: el módulo 2 lleva 4 imágenes (una por libro) en lugar de 3
 LIBROS[("b14", "en")] = {**COMUN_EN,
     "tapa": "bundle14-en", "prefijo": "recopilatorio14-en",
@@ -129,6 +138,19 @@ LIBROS[("b14", "en")] = {**COMUN_EN,
                 ("l3-d08.jpg", "0% 50%", "Real, simple physics", "one big idea in every book"),
                 ("l2-exp-v1.jpg", "0% 50%", "A home experiment", "with things from home"),
                 ("l4-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
+
+# Recopilatorio 5 a 8: igual que el 1 a 4, con 4 imágenes en el módulo 2
+LIBROS[("b58", "en")] = {**COMUN_EN,
+    "tapa": "bundle58-en", "prefijo": "recopilatorio58-en",
+    "serie": "I Grow, I Discover · Books 5–8", "titulo": "Tommy on the Move",
+    "lema": "Four milestones, one book",
+    "bajada": "Walk, run, jump, and climb the stairs: Tommy on the move in a single read-aloud collection.",
+    "cuadros": [("l5-d03.jpg", (200, 0, 1218, 1018)), ("l6-d04.jpg", (1200, 0, 2218, 1018)), ("l7-d05.jpg", (150, 0, 1168, 1018)), ("l8-d06.jpg", (1300, 0, 2318, 1018))],
+    "adentro_t": "Inside every book",
+    "adentro": [("l5-d01.jpg", "30% 60%", "A gentle story", "told by Tommy himself"),
+                ("l6-d06.jpg", "70% 60%", "Real, simple physics", "one big idea in every book"),
+                ("l7-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
+                ("l8-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
 
 BASE = f"""<!doctype html><html><head><meta charset="utf-8">{FUENTES}<style>
 *{{box-sizing:border-box}}body{{margin:0;font-family:Andika,sans-serif;color:#23304A}}

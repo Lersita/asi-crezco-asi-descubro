@@ -620,7 +620,7 @@ Un solo libro con los libros 5 a 8 adentro (98 páginas: 2 de presentación + 4 
 - **Título:** Tommy on the Move
 - **Subtítulo:** 4 Books in 1: Walk, Run, Jump, and Climb the Stairs
 - **Serie:** I Grow, I Discover
-- **Palabras clave (7):** toddler milestones picture book · walking running jumping book · physics for kids ages 4-7 · STEM picture book collection · early math for kindergarten · read aloud book bundle · books about growing up
+- **Palabras clave (7, del 3/12/2026):** `big brother big sister new baby sibling gift` · `STEM read aloud preschool kindergarten 1st grade` · `baby milestones early childhood development` · `box set collection book bundle holiday gift` · `push pull speed gravity effort experiments` · `walking running jumping climbing toddler stages` · `counting ordinal numbers measuring patterns math`
 
 **Descripción:**
 
@@ -644,7 +644,7 @@ Un solo libro con los libros 5 a 8 adentro (98 páginas: 2 de presentación + 4 
 - **Título:** Tommy en movimiento
 - **Subtítulo:** 4 libros en 1: caminar, correr, saltar y subir la escalera
 - **Serie:** Así crezco, así descubro
-- **Palabras clave (7):** libros infantiles en español · colección de libros para niños · física para niños de 4 a 7 años · aprender a caminar y correr · matemática temprana para niños · libro STEM en español · cuentos para leer en voz alta
+- **Palabras clave (7, del 3/12/2026):** `regalo hermano mayor hermana mayor nuevo bebé` · `STEM leer en voz alta preescolar kínder primaria` · `hitos del bebé desarrollo infantil temprano` · `colección paquete libros infantiles regalo navidad` · `fuerza velocidad gravedad esfuerzo experimentos` · `niño pequeño camina corre salta sube escaleras` · `contar ordinales medir secuencias matemáticas`
 
 **Descripción:**
 

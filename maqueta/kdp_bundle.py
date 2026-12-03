@@ -349,8 +349,9 @@ def pdf_interior(lang):
             w.write(fh)
     # Versión liviana y simple: la vista previa de KDP daba "Error processing interior" con el unido de 149 MB;
     # pasó con fotos a calidad 80 (unos 90 MB) en un PDF simple de fotos, como los libros sueltos
-    subprocess.run([sys.executable, str(AQUI / "kdp_achicar.py"), str(salida), str(salida) + ".tmp", "80"], check=True)
-    os.replace(str(salida) + ".tmp", salida)
+    tmp_pdf = str(salida).replace(".pdf", "-tmp.pdf")   # tiene que terminar en .pdf para que PIL sepa el formato
+    subprocess.run([sys.executable, str(AQUI / "kdp_achicar.py"), str(salida), tmp_pdf, "80"], check=True)
+    os.replace(tmp_pdf, salida)
     subprocess.run([sys.executable, str(AQUI / "kdp_limpiar.py"), str(salida)], check=True)
     print(salida, PAGINAS, "páginas")
 
