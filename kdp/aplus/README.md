@@ -325,3 +325,65 @@ Mismos 4 módulos, con las imágenes `libro8-en-…` y `serie-en.jpg` en el mód
 | Cuadro 3 | Hands lifting a cloth bag with books, a row of socks in two colors, and a child lifting the bag |
 | Adentro | What's inside: a story, simple physics, an experiment, and a page for grown-ups |
 | Serie | Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series |
+
+---
+
+# Libro 9 · inglés (Tommy Learns to Throw a Ball)
+
+Mismos 4 módulos, con las imágenes `libro9-en-…` y `serie-en.jpg` en el módulo 4. Content name: **Tommy Book 9 – EN**.
+
+**Módulo 1 · Standard Image Header With Text**
+- **Headline (arriba):** A ball, a curve, a big idea
+- **Headline (abajo):** SWISH! Rula flies through the air
+- **Body text:** Rula is waiting in the backyard, and today Tommy is going to learn to throw it really far. The first try lands right by his feet, THUMP! Then Dad shows him how: arm back, then forward… SWISH! Rula draws a curve in the air: its trajectory. Throw it gently and the curve is short; throw it hard and it's long. Then Dad draws chalk shapes on the tiles, and Tommy aims for the circle, the square, and the triangle. A gentle read-aloud story for curious kids ages 4 to 7, with a hands-on experiment and a page for grown-ups.
+- **Alt text:** Cover of Tommy Learns to Throw a Ball: a boy throwing a colorful ball in a curve
+
+**Módulo 2 · Standard Three Images & Text**
+- **Headline del módulo:** Learning through play
+- **Imagen 1 · Headline:** A curve in the air · **Body:** From the moment it leaves Tommy's hand, Rula draws a curve. That path is called a trajectory, and gravity pulls Rula down the whole time.
+  - **Alt text:** A colorful ball flying high along a dotted curve and coming down to the grass
+- **Imagen 2 · Headline:** Shapes everywhere · **Body:** The little flags are triangles, the door is a rectangle, and every tile is a square. And Rula? From the front, it looks like a circle!
+  - **Alt text:** Tommy pointing at a string of triangle flags in the backyard, next to his ball
+- **Imagen 3 · Headline:** Try it at home · **Body:** A simple, safe experiment with a sock, a box, and some tape: what curve does it make when you throw it gently, and when you throw it hard?
+  - **Alt text:** A sock flying along a dotted curve, a box, tape on the floor, and a child throwing a ball
+
+**Módulo 3 · Standard Single Image** (`libro9-en-3-adentro.jpg`): sin headline ni body.
+- **Alt text:** What's inside: a story, simple physics, an experiment, and a page for grown-ups
+
+**Módulo 4 · Standard Image Header With Text** (`serie-en.jpg`)
+- **Headline (arriba):** Follow Tommy as he grows
+- **Headline (abajo):** I Grow, I Discover
+- **Body text:** Each book follows Tommy through one of a baby's first big milestones, from rolling over to riding a bike, with one physics idea and one math idea in every story. Read them in order and watch Tommy grow.
+- **Alt text:** Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series
+
+---
+
+# Recopilatorio 5–8 · inglés (Tommy on the Move)
+
+Imágenes `recopilatorio58-en-…` (salen de `python3 maqueta/aplus.py b58-en`). Content name: **Tommy Books 5-8 Bundle – EN**. El módulo 2 es **Standard Four Image & Text** (4 imágenes, una por libro).
+
+**Módulo 1 · Standard Image Header With Text**
+- **Headline (arriba):** Tommy on the move, all in one book
+- **Headline (abajo):** Four milestones, four big discoveries
+- **Body text:** Walk, run, jump, and climb the stairs: this collection brings together books 5 to 8 of I Grow, I Discover. With Rula, his big colorful ball, Tommy discovers how pushing and pulling make things move, why nothing stops all at once, why everything that goes up comes back down, and why climbing takes effort. Along the way he counts steps, finishes first, second, and third, measures himself with blocks, and follows a sequence. A gentle read-aloud collection for curious kids ages 4 to 7.
+- **Alt text:** Cover of Tommy on the Move: four boys walking, running, jumping and climbing in a backyard
+
+**Módulo 2 · Standard Four Image & Text**
+- **Headline del módulo:** One milestone in every book
+- **Imagen 1 · Headline:** Book 5: Walk · **Body:** One step, two steps… Pushing and pulling are forces: they make things move, and heavy things need more force.
+  - **Alt text:** Toddler Tommy walking with his arms out for balance
+- **Imagen 2 · Headline:** Book 6: Run · **Body:** Fast and slow, and stopping isn't easy: nothing stops all at once. Then a race: first, second, third!
+  - **Alt text:** Tommy running fast past a tree, with speed lines behind him
+- **Imagen 3 · Headline:** Book 7: Jump · **Body:** HOP! Everything that goes up comes back down: that's gravity. Then Tommy measures how tall he is in blocks.
+  - **Alt text:** Tommy jumping in the backyard, with an arrow pointing up
+- **Imagen 4 · Headline:** Book 8: Climb the Stairs · **Body:** On every step, Tommy lifts his whole body: that takes effort. Hand, foot, foot: a sequence!
+  - **Alt text:** Tommy and Mom celebrating at the top of the stairs, with Dad below
+
+**Módulo 3 · Standard Single Image** (`recopilatorio58-en-3-adentro.jpg`): sin headline ni body.
+- **Alt text:** Inside every book: a story, simple physics, an experiment, and a page for grown-ups
+
+**Módulo 4 · Standard Image Header With Text** (`serie-en.jpg`)
+- **Headline (arriba):** Follow Tommy as he grows
+- **Headline (abajo):** I Grow, I Discover
+- **Body text:** Each book follows Tommy through one of a baby's first big milestones, from rolling over to riding a bike, with one physics idea and one math idea in every story. Read them in order and watch Tommy grow.
+- **Alt text:** Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series
