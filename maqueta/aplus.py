@@ -126,6 +126,23 @@ LIBROS[(9, "en")] = {**COMUN_EN,
                 ("l9-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
                 ("l9-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
 
+LIBROS[(10, "en")] = {**COMUN_EN,
+    "serie": "I Grow, I Discover · Book 10", "titulo": "Tommy Learns to Swim",
+    "bajada": "A read-aloud picture book about learning to swim, what floats and what sinks, and full and empty.",
+    "cuadros": [("l10-d04.jpg", (590, 0, 1608, 1018)), ("l10-d05.jpg", (950, 0, 1968, 1018)), ("l10-exp.jpg", (0, 0, 2400, 1610))],
+    "adentro": [("l10-d01.jpg", "15% 60%", "A gentle story", "told by Tommy himself"),
+                ("l10-d03.jpg", "75% 60%", "Real, simple physics", "what floats and what sinks"),
+                ("l10-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
+                ("l10-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
+LIBROS[(11, "en")] = {**COMUN_EN,
+    "serie": "I Grow, I Discover · Book 11", "titulo": "Tommy Learns to Ride a Bike",
+    "bajada": "A read-aloud picture book about riding a bike, turning wheels, balance on the move, and cycles.",
+    "cuadros": [("l11-d03.jpg", (1300, 0, 2318, 1018)), ("l11-d07.jpg", (1300, 0, 2318, 1018)), ("l11-exp.jpg", (0, 0, 2400, 1610))],
+    "adentro": [("l11-d01.jpg", "45% 60%", "A gentle story", "told by Tommy himself"),
+                ("l11-d06.jpg", "80% 60%", "Real, simple physics", "balance is easier on the move"),
+                ("l11-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
+                ("l11-p24.jpg", "50% 70%", "A page for grown-ups", "science, milestone and safety")]}
+
 # Recopilatorio 1 a 4: el módulo 2 lleva 4 imágenes (una por libro) en lugar de 3
 LIBROS[("b14", "en")] = {**COMUN_EN,
     "tapa": "bundle14-en", "prefijo": "recopilatorio14-en",
