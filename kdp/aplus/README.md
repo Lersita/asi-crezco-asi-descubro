@@ -387,3 +387,63 @@ Imágenes `recopilatorio58-en-…` (salen de `python3 maqueta/aplus.py b58-en`).
 - **Headline (abajo):** I Grow, I Discover
 - **Body text:** Each book follows Tommy through one of a baby's first big milestones, from rolling over to riding a bike, with one physics idea and one math idea in every story. Read them in order and watch Tommy grow.
 - **Alt text:** Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series
+
+---
+
+# Libro 10 · inglés (Tommy Learns to Swim)
+
+Mismos 4 módulos, con las imágenes `libro10-en-…` y `serie-en.jpg` en el módulo 4. Content name: **Tommy Book 10 – EN**.
+
+**Módulo 1 · Standard Image Header With Text**
+- **Headline (arriba):** What floats, what sinks?
+- **Headline (abajo):** A day at the pool with Rula
+- **Body text:** Today Tommy goes to the pool with Mom and Dad, and he's going to learn to swim. The water is cold, but with Dad there, he's brave. Rula floats, because it's full of air inside; the colorful ring sinks all the way to the bottom. Tommy fills his lungs with air and floats just like Rula, then kicks his way to Mom with a kickboard. SPLISH, SPLASH! And at the edge, he fills a bucket cup by cup: full, empty, and half full. A gentle read-aloud story for curious kids ages 4 to 7, with a hands-on experiment and a page for grown-ups.
+- **Alt text:** Cover of Tommy Learns to Swim: a boy with goggles kicking on a board next to Dad in a pool
+
+**Módulo 2 · Standard Three Images & Text**
+- **Headline del módulo:** Learning through play
+- **Imagen 1 · Headline:** Floats or sinks? · **Body:** Rula floats, because it's full of air inside. The colorful ring sinks all the way to the bottom, and with his goggles on, Tommy can see it down there!
+  - **Alt text:** Tommy putting his face in the water with goggles on, a ball floating and a ring at the bottom
+- **Imagen 2 · Headline:** Floating like Rula · **Body:** Dad's hands under his back, eyes on the sky, lungs full of air… Tommy floats! With lots of air inside, he floats just like Rula.
+  - **Alt text:** Tommy floating on his back in the pool with Dad's hands under him, next to a colorful ball
+- **Imagen 3 · Headline:** Try it at home · **Body:** A simple, safe experiment with a bowl of water, an orange, a cork, a bottle, and a spoon: which things float and which sink? And what happens when you peel the orange?
+  - **Alt text:** A bowl of water with floating and sunken objects, an orange, a cup pouring water, and a child
+
+**Módulo 3 · Standard Single Image** (`libro10-en-3-adentro.jpg`): sin headline ni body.
+- **Alt text:** What's inside: a story, simple physics, an experiment, and a page for grown-ups
+
+**Módulo 4 · Standard Image Header With Text** (`serie-en.jpg`)
+- **Headline (arriba):** Follow Tommy as he grows
+- **Headline (abajo):** I Grow, I Discover
+- **Body text:** Each book follows Tommy through one of a baby's first big milestones, from rolling over to riding a bike, with one physics idea and one math idea in every story. Read them in order and watch Tommy grow.
+- **Alt text:** Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series
+
+---
+
+# Libro 11 · inglés (Tommy Learns to Ride a Bike)
+
+Mismos 4 módulos, con las imágenes `libro11-en-…` y `serie-en.jpg` en el módulo 4. Content name: **Tommy Book 11 – EN**.
+
+**Módulo 1 · Standard Image Header With Text**
+- **Headline (arriba):** Wheels, balance, and laps
+- **Headline (abajo):** The last big milestone of the series
+- **Body text:** Dad got Tommy a green bike and a helmet, and today he's going to learn to ride it. The front wheel turns and turns, just like Rula when it rolls, and with every turn the bike moves forward. Up, forward, down, back: the pedals make a cycle. Without training wheels, standing still is hard… but when the bike is moving, it's easier to keep his balance! Then Tommy rides laps around the park, always coming back to where he started. A gentle read-aloud story for curious kids ages 4 to 7, with a hands-on experiment and a page for grown-ups.
+- **Alt text:** Cover of Tommy Learns to Ride a Bike: a boy in a helmet riding a green bike, with Dad behind
+
+**Módulo 2 · Standard Three Images & Text**
+- **Headline del módulo:** Learning through play
+- **Imagen 1 · Headline:** The wheel turns · **Body:** The front wheel turns and turns, just like Rula when it rolls. One turn, two turns, three turns… with every turn, the bike moves forward.
+  - **Alt text:** Close-up of a bike's front wheel with a curved arrow showing it turning, and a ball in the basket
+- **Imagen 2 · Headline:** On my own! · **Body:** Dad lets go, and Tommy keeps pedaling. When the bike is moving, it's easier to keep your balance; when it stops, you put a foot down.
+  - **Alt text:** Tommy riding his bike on his own around the park, with his ball in the basket
+- **Imagen 3 · Headline:** Try it at home · **Body:** A simple, safe experiment with two round lids and a sticker: how far does one turn go? And does a rolling lid stay up while it rolls?
+  - **Alt text:** Two round lids of different sizes rolling on a wooden floor, and a child rolling a lid
+
+**Módulo 3 · Standard Single Image** (`libro11-en-3-adentro.jpg`): sin headline ni body.
+- **Alt text:** What's inside: a story, simple physics, an experiment, and a page for grown-ups
+
+**Módulo 4 · Standard Image Header With Text** (`serie-en.jpg`)
+- **Headline (arriba):** Follow Tommy as he grows
+- **Headline (abajo):** I Grow, I Discover
+- **Body text:** Each book follows Tommy through one of a baby's first big milestones, from rolling over to riding a bike, with one physics idea and one math idea in every story. Read them in order and watch Tommy grow.
+- **Alt text:** Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series
