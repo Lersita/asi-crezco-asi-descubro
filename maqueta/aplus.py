@@ -169,6 +169,19 @@ LIBROS[("b58", "en")] = {**COMUN_EN,
                 ("l7-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
                 ("l8-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
 
+# Recopilatorio 9 a 11: tres libros, así que el módulo 2 vuelve a ser de 3 imágenes (una por libro)
+LIBROS[("b911", "en")] = {**COMUN_EN,
+    "tapa": "bundle911-en", "prefijo": "recopilatorio911-en",
+    "serie": "I Grow, I Discover · Books 9–11", "titulo": "Tommy's Big Adventures",
+    "lema": "Three adventures, one book",
+    "bajada": "Throw a ball, swim, and ride a bike: Tommy's big adventures in a single read-aloud collection.",
+    "cuadros": [("l9-d04.jpg", (1150, 0, 2168, 1018)), ("l10-d05.jpg", (950, 0, 1968, 1018)), ("l11-d07.jpg", (1300, 0, 2318, 1018))],
+    "adentro_t": "Inside every book",
+    "adentro": [("l9-d02.jpg", "50% 60%", "A gentle story", "told by Tommy himself"),
+                ("l10-d03.jpg", "75% 60%", "Real, simple physics", "one big idea in every book"),
+                ("l11-exp.jpg", "50% 50%", "A home experiment", "with things from home"),
+                ("l10-p24.jpg", "50% 60%", "A page for grown-ups", "science, milestone and safety")]}
+
 BASE = f"""<!doctype html><html><head><meta charset="utf-8">{FUENTES}<style>
 *{{box-sizing:border-box}}body{{margin:0;font-family:Andika,sans-serif;color:#23304A}}
 .lienzo{{position:relative;overflow:hidden;background:#FFF9E7}}

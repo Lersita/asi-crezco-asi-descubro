@@ -672,7 +672,7 @@ Un solo libro con los libros 9 a 11 adentro (74 páginas: 2 de presentación + 3
 - **Título:** Tommy's Big Adventures
 - **Subtítulo:** 3 Books in 1: Throw a Ball, Swim, and Ride a Bike
 - **Serie:** I Grow, I Discover
-- **Palabras clave (7):** preschool milestones picture book · learning to swim and ride a bike · physics for kids ages 4-7 · STEM picture book collection · early math for kindergarten · read aloud book bundle · books about growing up
+- **Palabras clave (7, del 14/12/2026):** `big brother big sister new baby sibling gift` · `STEM read aloud preschool kindergarten 1st grade` · `baby milestones early childhood development` · `box set collection book bundle holiday gift` · `trajectory floating sinking wheels balance science` · `throwing swimming bike riding preschool stages` · `shapes volume full empty cycles laps early math`
 
 **Descripción:**
 
@@ -695,7 +695,7 @@ Un solo libro con los libros 9 a 11 adentro (74 páginas: 2 de presentación + 3
 - **Título:** Las grandes aventuras de Tommy
 - **Subtítulo:** 3 libros en 1: lanzar una pelota, nadar y andar en bicicleta
 - **Serie:** Así crezco, así descubro
-- **Palabras clave (7):** libros infantiles en español · colección de libros para niños · física para niños de 4 a 7 años · aprender a nadar y andar en bicicleta · matemática temprana para niños · libro STEM en español · cuentos para leer en voz alta
+- **Palabras clave (7, del 14/12/2026):** `regalo hermano mayor hermana mayor nuevo bebé` · `STEM leer en voz alta preescolar kínder primaria` · `hitos del bebé desarrollo infantil temprano` · `colección paquete libros infantiles regalo navidad` · `trayectoria flotar hundir ruedas equilibrio` · `lanzar nadar andar en bicicleta etapas preescolar` · `figuras lleno vacío volumen ciclos vueltas`
 
 **Descripción:**
 

@@ -447,3 +447,33 @@ Mismos 4 módulos, con las imágenes `libro11-en-…` y `serie-en.jpg` en el mó
 - **Headline (abajo):** I Grow, I Discover
 - **Body text:** Each book follows Tommy through one of a baby's first big milestones, from rolling over to riding a bike, with one physics idea and one math idea in every story. Read them in order and watch Tommy grow.
 - **Alt text:** Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series
+
+---
+
+# Recopilatorio 9–11 · inglés (Tommy's Big Adventures)
+
+Imágenes `recopilatorio911-en-…` (salen de `python3 maqueta/aplus.py b911-en`). Content name: **Tommy Books 9-11 Bundle – EN**. Son tres libros, así que el módulo 2 vuelve a ser **Standard Three Images & Text** (una imagen por libro).
+
+**Módulo 1 · Standard Image Header With Text**
+- **Headline (arriba):** Tommy's big adventures, all in one book
+- **Headline (abajo):** Three milestones, three big discoveries
+- **Body text:** Throw a ball, swim, and ride a bike: this collection brings together the last three books of I Grow, I Discover. With Rula, his big colorful ball, Tommy discovers that a thrown ball draws a curve, that things full of air float, and that a moving bike is easier to balance than a still one. Along the way he finds circles, squares, and triangles, fills a bucket cup by cup, and counts laps around the park. A gentle read-aloud collection for curious kids ages 4 to 7.
+- **Alt text:** Cover of Tommy's Big Adventures: three boys throwing a ball, swimming and riding a bike in a park
+
+**Módulo 2 · Standard Three Images & Text**
+- **Headline del módulo:** One milestone in every book
+- **Imagen 1 · Headline:** Book 9: Throw a Ball · **Body:** SWISH! A thrown ball draws a curve in the air: its trajectory. Then Tommy finds circles, squares, and triangles all around.
+  - **Alt text:** A colorful ball flying high along a dotted curve and coming down to the grass
+- **Imagen 2 · Headline:** Book 10: Swim · **Body:** Rula floats because it's full of air inside, and with his lungs full of air, Tommy floats too. Then he fills a bucket: full, empty, half full.
+  - **Alt text:** Tommy floating on his back in the pool with Dad's hands under him, next to a colorful ball
+- **Imagen 3 · Headline:** Book 11: Ride a Bike · **Body:** The wheel turns like Rula when it rolls, and a moving bike is easier to balance. Then Tommy rides laps around the park.
+  - **Alt text:** Tommy riding his bike on his own around the park, with his ball in the basket
+
+**Módulo 3 · Standard Single Image** (`recopilatorio911-en-3-adentro.jpg`): sin headline ni body.
+- **Alt text:** Inside every book: a story, simple physics, an experiment, and a page for grown-ups
+
+**Módulo 4 · Standard Image Header With Text** (`serie-en.jpg`)
+- **Headline (arriba):** Follow Tommy as he grows
+- **Headline (abajo):** I Grow, I Discover
+- **Body text:** Each book follows Tommy through one of a baby's first big milestones, from rolling over to riding a bike, with one physics idea and one math idea in every story. Read them in order and watch Tommy grow.
+- **Alt text:** Tommy growing up, from a baby rolling over to a boy riding a bike: the 11 milestones of the series
