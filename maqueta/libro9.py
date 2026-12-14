@@ -2,14 +2,16 @@
 """Maqueta del libro 9 (versión varón; la versión mujer queda para más adelante).
 Uso: python3 maqueta/libro9.py -> maqueta/libro9.html
 La palabra TRAYECTORIA y las figuras de tiza (círculo, cuadrado y triángulo) se dibujan acá
-(la IA no dibuja textos ni figuras). En la doble 3 se corre el encuadre para alejar a Rula del pliegue."""
+(la IA no dibuja textos ni figuras). En la doble 3 se corre el encuadre para alejar a Rula del pliegue. En la doble 7, la ilustración (d07-v2) suma el segundo tiro:
+una segunda Rula y su curva, y el cuadrado va debajo de esa Rula."""
 from comun import B, e, palabra, texto, doble, portada, experimento, escribir
 
 TIZA = "rgba(255,253,245,.92)"
 
 
-def tiza(forma, x, y, w, h, giro=0):
-    """Figura de tiza en perspectiva sobre las baldosas: caja de w × h mm con centro en x, y."""
+def tiza(forma, x, y, w, h, giro=0, hueco=None):
+    """Figura de tiza en perspectiva sobre las baldosas: caja de w × h mm con centro en x, y.
+    hueco=(cx, cy, r) en mm: la tiza no se dibuja ahí, para que quede por detrás de una Rula."""
     trazo = f'fill="none" stroke="{TIZA}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 1.2"'
     if forma == "circulo":
         dib = f'<ellipse cx="50" cy="50" rx="46" ry="44" {trazo}/>'
@@ -17,8 +19,13 @@ def tiza(forma, x, y, w, h, giro=0):
         dib = f'<rect x="6" y="6" width="88" height="88" {trazo}/>'
     else:
         dib = f'<path d="M50 5 L95 93 L5 93 Z" {trazo}/>'
+    mascara = ""
+    if hueco:
+        hx, hy, hr = hueco[0] - (x - w / 2), hueco[1] - (y - h / 2), hueco[2]
+        g = f"radial-gradient(circle {hr}mm at {hx}mm {hy}mm, transparent 98%, #000 100%)"
+        mascara = f"-webkit-mask-image:{g};mask-image:{g};"
     return (f'<svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;left:{x - w / 2}mm;top:{y - h / 2}mm;'
-            f'width:{w}mm;height:{h}mm;transform:rotate({giro}deg);filter:drop-shadow(0 0 .4mm rgba(255,255,255,.6))">{dib}</svg>')
+            f'width:{w}mm;height:{h}mm;transform:rotate({giro}deg);{mascara}filter:drop-shadow(0 0 .4mm rgba(255,255,255,.6))">{dib}</svg>')
 
 
 def armar(nombre, I):
@@ -38,7 +45,7 @@ def armar(nombre, I):
     figuras = [tiza("circulo", 40, 192, 24, 13, -8), tiza("cuadrado", 78, 194, 22, 12, -8), tiza("triangulo", 118, 196, 24, 13, -8)]
     S.append(doble(f"{I}d06.jpg", [texto("Papá dibuja formas con tiza en las baldosas.", 24, 12, 140), *figuras,
         texto("Un CÍRCULO, bien redondo. Un CUADRADO, con cuatro lados iguales. Un TRIÁNGULO, con tres puntas.", 226, 12, 150)], (12, 13)))
-    figuras7 = [tiza("triangulo", 175, 196, 30, 16, -4), tiza("circulo", 255, 180, 52, 20, -3), tiza("cuadrado", 312, 199, 28, 14, -3)]
+    figuras7 = [tiza("triangulo", 175, 196, 30, 16, -4), tiza("circulo", 255, 180, 52, 20, -3, hueco=(257.8, 164.8, 19.8)), tiza("cuadrado", 300, 195, 54, 26, -3, hueco=(302.3, 186.4, 21.3))]
     S.append(doble(f"{I}d07.jpg", [texto("Apunto al círculo y tiro… ¡Rula cae adentro!", 24, 12, 140), *figuras7,
         texto("Ahora, al triángulo. ¡Uy, se pasó! Cayó en el cuadrado.", 226, 12, 140)], (14, 15)))
     S.append(doble(f"{I}d08.jpg", [texto("En el patio hay formas por todos lados. La puerta es un rectángulo y cada baldosa es un cuadrado.", 24, 12, 170),
