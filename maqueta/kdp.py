@@ -4,7 +4,8 @@ Parte de la maqueta de la versión Tomi (maqueta/libroN.html), cambia los textos
 o inglés (maqueta/kdp_textos.py), saca las etiquetas de borrador y los números de página,
 deja los textos dentro de los márgenes de KDP y parte cada doble en dos páginas con sangrado.
 
-Uso: python3 maqueta/kdp.py N es|en  → maqueta/kdp-libroN-es.html
+Uso: python3 maqueta/kdp.py N es|en [--con-portada]  → maqueta/kdp-libroN-es.html
+     (la página 1 es una portadilla; con --con-portada, la portada completa, como en la primera edición)
      (después: node maqueta/kdp_pdf.js maqueta/kdp-libroN-es.html salida.pdf)
 Si existe maqueta/img-kdp/<imagen>.jpg (ilustración ampliada para imprenta), se usa esa."""
 import re, sys, html
@@ -65,6 +66,22 @@ def traducir(doc, n, i):
     return doc, faltan
 
 
+SERIE = {"es": ("Así crezco, así descubro", "Libro"), "en": ("I Grow, I Discover", "Book")}
+
+
+def portadilla(n, lang, i):
+    """Página 1 del libro impreso: título, autor y una Rula chica (la tapa de cartulina ya muestra la portada;
+    antes se repetía adentro). Decidido el 16/12/2026, después de ver la muestra impresa del libro 1."""
+    t1, t2 = TITULOS[n][i]
+    serie, libro = SERIE[lang]
+    return (f'<div class="kpage papel portadilla"><div class="pt">'
+            f'<div class="pt-serie">{html.escape(serie)} · {libro} {n}</div>'
+            f'<h1 class="pt-t">{html.escape(t1)}<br>{html.escape(t2)}</h1>'
+            f'<div class="autor">by LERSA</div>'
+            f'<img class="pt-rula" src="../web/img/rula.webp" alt="">'
+            f'</div></div>')
+
+
 def correr_textos(doc):
     """Textos de la página derecha: 4 mm más lejos del pliegue (margen interior de KDP)."""
     def mover(m):
@@ -73,7 +90,7 @@ def correr_textos(doc):
     return re.sub(r'(<div class="txt" style="left:)([\d.]+)mm', mover, doc)
 
 
-def armar(n, lang):
+def armar(n, lang, con_portada=False):
     i = 0 if lang == "es" else 1
     doc = (AQUI / f"libro{n}.html").read_text(encoding="utf-8")
     doc, faltan = traducir(doc, n, i)
@@ -96,6 +113,8 @@ def armar(n, lang):
             extra = f'<div class="legal"><span>{html.escape(LEGAL[lang])}</span></div>' if k == 12 else ""
             paginas.append(f'<div class="kpage"><div class="kspread" style="left:{x:.3f}mm">{s}</div>{extra}</div>')
     assert len(paginas) == 24, len(paginas)
+    if not con_portada:
+        paginas[0] = portadilla(n, lang, i)
 
     css = f"""
 @page{{size:{PAG_W}mm {PAG_H}mm;margin:0}}
@@ -107,6 +126,11 @@ html,body{{margin:0;width:{PAG_W}mm;overflow:hidden}}
 .txt{{translate:0 3mm}}
 .legal{{position:absolute;left:24mm;right:24mm;bottom:15mm;font:7pt/1.3 Andika,sans-serif;color:#6E5F52;text-align:center}}
 .legal span{{background:#FFF9E7;padding:1mm 3mm;border-radius:1.5mm}}
+.kpage.portadilla{{background:#FFF9E7 var(--grano)}}
+.portadilla .pt{{position:absolute;left:30mm;right:24mm;top:38mm;text-align:center}}
+.pt-serie{{font-family:Fraunces,serif;font-weight:600;font-size:11pt;letter-spacing:.2em;text-transform:uppercase;color:#C4532E}}
+.pt-t{{font-size:40pt;margin:7mm 0 6mm}}
+.pt-rula{{display:block;width:62mm;margin:18mm auto 0;filter:drop-shadow(0 1.5mm 2mm rgba(70,45,20,.25))}}
 """
     doc = re.sub(r"@page\{[^}]*\}", "", doc)   # la regla de página de la maqueta (432 × 216 mm) confunde al navegador
     doc = doc.replace("</style>", css + "</style>", 1)
@@ -118,4 +142,5 @@ html,body{{margin:0;width:{PAG_W}mm;overflow:hidden}}
 
 
 if __name__ == "__main__":
-    armar(int(sys.argv[1]), sys.argv[2])
+    # --con-portada: deja la portada como página 1 (como antes); sin eso, va la portadilla
+    armar(int(sys.argv[1]), sys.argv[2], "--con-portada" in sys.argv)

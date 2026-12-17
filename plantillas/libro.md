@@ -8,7 +8,7 @@ Decidido el 25 de octubre de 2026: el experimento ocupa una doble (páginas 22 y
 
 | Página | Contenido | Formato |
 | --- | --- | --- |
-| 1 | Portada interior (título, Tomi y Rula) | Página sola, derecha |
+| 1 | Portada interior (título, Tomi y Rula). En el libro impreso de KDP, portadilla: serie, título, autor y una Rula chica (16/12/2026) | Página sola, derecha |
 | 2–3 | Doble 1 | Doble |
 | 4–5 | Doble 2 | Doble |
 | 6–7 | Doble 3 | Doble |
